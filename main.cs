@@ -59,18 +59,26 @@ namespace simpleDataTypes
             //     Console.WriteLine($"name:{user.name}");
             // }
 
-            Statics statics = new Statics();
-            statics.name = "mashhood";
-            Statics.website = "yuhahah";
+            // Statics statics = new Statics();
+            // statics.name = "mashhood";
+            // Statics.website = "yuhahah";
 
 
-            Statics m1 = new Statics();
-            Statics m2 = new Statics();
-            Statics m3 = new Statics();
-            Statics m4 = new Statics();
-            Statics m5 = new Statics();
+            // Statics m1 = new Statics();
+            // Statics m2 = new Statics();
+            // Statics m3 = new Statics();
+            // Statics m4 = new Statics();
+            // Statics m5 = new Statics();
 
-            Console.ReadKey();
+            // Console.ReadKey();
+
+
+            Parent parent1 = new Parent();
+            parent1.minus(1,3);
+
+            Child child1 = new Child();
+            child1.multiple(12, 4); // method of itself
+            child1.sum(3,5); // parent method
         }
     }
 }

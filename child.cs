@@ -1,0 +1,9 @@
+namespace FirstCSharp;
+
+class Child:Parent
+{
+    public int multiple(int a, int b)
+    {
+        return a * b;
+    }
+}
