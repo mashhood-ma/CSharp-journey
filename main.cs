@@ -31,34 +31,46 @@ namespace simpleDataTypes
             // Console.WriteLine(User1.name + " " + User1.lastName);
             // Console.ReadKey(); // if i comment this line, the app automatically closes when the stuff is over.
 
-            Console.WriteLine("how many people do u need?");
-            int number = Convert.ToInt32(Console.ReadLine());
-            User[] people = new User[number];
+            // Console.WriteLine("how many people do u need?");
+            // int number = Convert.ToInt32(Console.ReadLine());
+            // User[] people = new User[number];
 
-            for (int i = 0; i < number; i++)
-            {
-                Console.WriteLine($"enter user {i+1} name");
-                string name =  Convert.ToString(Console.ReadLine());
+            // for (int i = 0; i < number; i++)
+            // {
+            //     Console.WriteLine($"enter user {i+1} name");
+            //     string name =  Convert.ToString(Console.ReadLine());
 
-                Console.WriteLine($"enter user {i+1} lastname");
-                string lastname =  Convert.ToString(Console.ReadLine());
+            //     Console.WriteLine($"enter user {i+1} lastname");
+            //     string lastname =  Convert.ToString(Console.ReadLine());
 
-                Console.WriteLine($"enter user {i+1} phonenumber");
-                string phonenumber =  Convert.ToString(Console.ReadLine());
+            //     Console.WriteLine($"enter user {i+1} phonenumber");
+            //     string phonenumber =  Convert.ToString(Console.ReadLine());
 
-                Console.WriteLine($"enter user {i+1} email");
-                string email =  Convert.ToString(Console.ReadLine());
+            //     Console.WriteLine($"enter user {i+1} email");
+            //     string email =  Convert.ToString(Console.ReadLine());
 
-                User p = new User(name, lastname, phonenumber, email);
+            //     User p = new User(name, lastname, phonenumber, email);
 
-                people[i] = p;
-            }
+            //     people[i] = p;
+            // }
 
-            foreach(User user in people)
-            {
-                Console.WriteLine($"name:{user.name}");
-            }
+            // foreach(User user in people)
+            // {
+            //     Console.WriteLine($"name:{user.name}");
+            // }
 
+            Statics statics = new Statics();
+            statics.name = "mashhood";
+            Statics.website = "yuhahah";
+
+
+            Statics m1 = new Statics();
+            Statics m2 = new Statics();
+            Statics m3 = new Statics();
+            Statics m4 = new Statics();
+            Statics m5 = new Statics();
+
+            Console.ReadKey();
         }
     }
 }
